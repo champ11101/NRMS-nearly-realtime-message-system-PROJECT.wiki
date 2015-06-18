@@ -1,1 +1,1 @@
-Welcome to the NRMS-nearly realtime message system PROJECT wiki!
+Welcome to the NRMS nearly realtime message system PROJECT wiki!
